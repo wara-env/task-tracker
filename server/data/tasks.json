@@ -1,0 +1,5 @@
+[
+  {"id":"1","title":"Pelajari fundamental React","description":"Pahami component, props, state, dan hooks.","status":"in-progress","priority":"high","dueDate":"2026-12-08","createdAt":"2026-12-07T08:00:00.000Z"},
+  {"id":"2","title":"Buat REST API dengan Express","description":"Implementasikan endpoint CRUD untuk task.","status":"pending","priority":"medium","dueDate":"2026-12-10","createdAt":"2026-12-07T08:10:00.000Z"},
+  {"id":"3","title":"Review materi jaringan komputer","description":"Pelajari kembali konsep TCP, UDP, dan routing.","status":"completed","priority":"low","dueDate":"2026-12-06","createdAt":"2026-12-06T08:00:00.000Z"}
+]
